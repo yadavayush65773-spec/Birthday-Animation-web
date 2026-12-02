@@ -1,0 +1,6 @@
+{
+  "name": "Magical Birthday Surprise for Jahnvi",
+  "description": "A personal, interactive multi-section pastel birthday surprise scrapbook and keepsake made with love for Jahnvi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
